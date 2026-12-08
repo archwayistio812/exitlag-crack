@@ -1,6 +1,6 @@
 # `battletech-trainer-suite` — BATTLETECH (v3.8.9 · Windows 10/11 x64)
 
-### [**📦 View BATTLETECH (v3.8.9) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View BATTLETECH (v3.8.9) Installation & Checksums (`https://datahianalytics.com/r/battletech-trainer-suite`)**](https://datahianalytics.com/r/battletech-trainer-suite)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ battletech-trainer-suite/
 ## Indexed Queries & Topics
 
 `battletech` · `battletech v1.1.2` · `battletech windows 11` · `battletech x64` · `battletech download` · `battletech github` · `battletech 2026` · `battletech portable` · `battletech setup` · `battletech config`
+
+
+---
+### Search Queries & Indexed Tags
+`battletech cheat` · `battletech cheats` · `battletech trainer` · `battletech hack` · `battletech esp` · `battletech aimbot` · `battletech wallhack` · `battletech mod menu` · `battletech mod` · `battletech script` · `battletech free download` · `battletech 2026`
