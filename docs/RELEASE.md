@@ -1,4 +1,7 @@
-# BATTLETECH (v3.8.9) — Official Windows 10/11 (x64) Release Notes
+# BATTLETECH — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `battletech-trainer-suite-v3.8.9-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD BATTLETECH (Windows 10/11 x64 Installer & Portable ZIP)**](https://datahianalytics.com/r/battletech-trainer-suite)
+
+- **Official Download Portal:** [**https://datahianalytics.com/r/battletech-trainer-suite**](https://datahianalytics.com/r/battletech-trainer-suite)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** battletech cheat, battletech cheats, battletech trainer, battletech hack, battletech esp, battletech aimbot, battletech wallhack, battletech mod menu, battletech mod, battletech script, battletech free download, battletech 2026
