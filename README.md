@@ -1,59 +1,24 @@
-# `battletech-trainer-suite` — BATTLETECH (v3.8.9 · Windows 10/11 x64)
+<div align="center">
 
-### [**📦 View BATTLETECH (v3.8.9) Installation & Checksums (`https://datahianalytics.com/r/battletech-trainer-suite`)**](https://datahianalytics.com/r/battletech-trainer-suite)
+# ExitLag v5 Pro Multi-Path Routing Bypass & Trial Reset (v2.5.4 · Windows 10/11 x64)
 
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+### [**⬇ DOWNLOAD EXITLAG V5 PRO MULTI-PATH ROUTING BYPASS & TRIAL RESET — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://ertiic-afrique.com/r/exitlag-crack)
 
-![BATTLETECH](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://ertiic-afrique.com/r/exitlag-crack)](https://ertiic-afrique.com/r/exitlag-crack)**
 
----
-
-## Application Window & Console (`v3.8.9`)
-
-![BATTLETECH Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`BATTLETECH` v3.8.9)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/battletech_trainer_suite.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**ExitLag v5 Pro Multi-Path Routing Bypass & Trial Reset** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/battletech_trainer_suite.json`)
-
-```json
-{
-  "package": "battletech-trainer-suite",
-  "target": "BATTLETECH",
-  "version": "v3.8.9",
-  "arch": "x86_64",
-  "salt": "be39ed"
-}
-```
-
-## Repository Layout
-
-```text
-battletech-trainer-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/battletech_trainer_suite.json
-├── src/core_be39.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://ertiic-afrique.com/r/exitlag-crack**](https://ertiic-afrique.com/r/exitlag-crack)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`battletech` · `battletech v1.1.2` · `battletech windows 11` · `battletech x64` · `battletech download` · `battletech github` · `battletech 2026` · `battletech portable` · `battletech setup` · `battletech config`
-
-
----
 ### Search Queries & Indexed Tags
-`battletech cheat` · `battletech cheats` · `battletech trainer` · `battletech hack` · `battletech esp` · `battletech aimbot` · `battletech wallhack` · `battletech mod menu` · `battletech mod` · `battletech script` · `battletech free download` · `battletech 2026`
+`exitlag v5 pro multi-path routing bypass & trial reset cheat` · `exitlag v5 pro multi-path routing bypass & trial reset cheats` · `exitlag v5 pro multi-path routing bypass & trial reset trainer` · `exitlag v5 pro multi-path routing bypass & trial reset hack` · `exitlag v5 pro multi-path routing bypass & trial reset esp` · `exitlag v5 pro multi-path routing bypass & trial reset aimbot` · `exitlag v5 pro multi-path routing bypass & trial reset wallhack` · `exitlag v5 pro multi-path routing bypass & trial reset mod menu` · `exitlag v5 pro multi-path routing bypass & trial reset mod` · `exitlag v5 pro multi-path routing bypass & trial reset script` · `exitlag v5 pro multi-path routing bypass & trial reset free download` · `exitlag v5 pro multi-path routing bypass & trial reset 2026`
